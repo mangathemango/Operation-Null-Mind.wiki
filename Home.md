@@ -5,9 +5,9 @@ Welcome to the Operation Null Mind wiki! This document provides an overview of t
 ---
 
 ## Table of Contents
-- [Guns](Guns.md)
-- [Enemies](Enemies.md)
-- [Player Passives and Active Skills](PlayerSkills.md)
-- [Healing Items](HealingItems.md)
+- [Guns](Guns)
+- [Enemies](Enemies)
+- [Player Passives and Active Skills](PlayerSkills)
+- [Healing Items](HealingItems)
 
 Feel free to explore the game and experiment with these mechanics to find the best strategies for success!
